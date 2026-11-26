@@ -1,8 +1,8 @@
 import os
 from pathlib import Path
 
-# Elevator's humorous one-liner within 120 characters
-LINE: str = "Relax, that buzzer wasn't the weight limit. I just didn't want that guy in here either."
+# Refined elevator one-liner: an alibi from the elevator covering for the passenger's fake-panic door-close guilt
+LINE: str = "Relax, I'll tell him when I get back to the lobby that you were frantically pressing 'Door Open'."
 
 
 def write_entry(dest: Path, content: str) -> None:
@@ -19,7 +19,7 @@ def main() -> None:
 
     text = f"{LINE}\n"
 
-    # Write to custom environment path if provided
+    # Write to custom environment path if specified
     env_path = os.environ.get("ENTRY_OUTPUT")
     if env_path:
         p = Path(env_path)
